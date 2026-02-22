@@ -1,0 +1,14 @@
+[client]
+toolbarMode = 'minimal'
+showSidebarNavigation = 'false'
+
+
+[theme]
+base = 'light'
+primaryColor = '#1a42b9ff'
+backgroundColor = 'transparent'
+secondaryBackgroundColor = '#3ae90fff'
+textColor = '#071196ff'
+font = 'sans-serif'
+baseRadius = '15px'
+borderColor = '#f80f0fff'

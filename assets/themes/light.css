@@ -1,0 +1,38 @@
+/* Light theme */
+:root {
+    --bg-main: #f7f8fb;
+    --bg-surface: #ffffff;
+    --text-main: #1f2937;
+    --text-muted: #4b5563;
+    --border-color: #dbe2ea;
+}
+
+.stApp {
+    background: linear-gradient(180deg, #f7f8fb 0%, #eef2f7 100%);
+    color: var(--text-main);
+}
+
+.st-key-green button{
+    background-color: red;
+    background:
+        radial-gradient(circle at 10% 10%, #1e293b 0%, #0f172a 55%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.06));
+}
+
+.block-container {
+    padding-top: 0 !important;
+}   
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+h1, h2, h3, p, label, span {
+    color: var(--text-main);
+}
+
+small {
+    color: var(--text-muted);
+}

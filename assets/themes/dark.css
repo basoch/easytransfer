@@ -1,0 +1,79 @@
+/* Dark theme */
+:root {
+    --bg-main: #0f172a;
+    --bg-surface: #111827;
+    --text-main: #4af017;
+    --text-muted: #9ca3af;
+    --border-color: #334155;
+}
+
+.stApp {
+    background:
+        radial-gradient(circle at 10% 10%, #1e293b 0%, #0f172a 55%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.06));
+    color: var(--text-main);
+}
+
+.st-key-green button{
+    background-color: red;
+    background:
+        radial-gradient(circle at 10% 10%, #1e293b 0%, #0f172a 55%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.06));
+}
+
+.block-container {
+    padding-top: 0 !important;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: rgba(17, 24, 39, 0.75);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+h1, h2, h3, p, label, span {
+    color: var(--text-main);
+}
+
+small {
+    color: var(--text-muted);
+}
+
+
+/* ===== Dropdowny (selectbox/multiselect) – DARK ===== */
+
+/* zamknięte pole selectbox/multiselect */
+[data-baseweb="select"] > div {
+    background-color: rgba(17, 24, 39, 0.85) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 8px !important;
+    color: var(--text-main) !important;
+}
+
+/* panel dropdown (tło listy po rozwinięciu) */
+[data-baseweb="popover"] {
+    background-color: var(--bg-surface) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+}
+
+/* lista opcji */
+[data-baseweb="menu"] {
+    background-color: var(--bg-surface) !important;
+}
+
+/* pojedyncze opcje */
+[data-baseweb="menu"] div {
+    color: var(--text-main) !important;
+}
+
+/* hover na opcji */
+[data-baseweb="menu"] div:hover {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-testid="stElementContainer"]:has(iframe[data-testid="stCustomComponentV1"]) .st-emotion-cache-8atqhb {
+    background: transparent !important;
+    background-color: transparent !important;
+}
